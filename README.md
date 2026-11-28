@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # serp-overlap
 
@@ -14,6 +14,8 @@
 - [Usage](#usage)
 - [FAQ](#faq)
 - [Limitations](#limitations)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -74,6 +76,23 @@ It is a simple, repeatable cut. Deeper positions change a lot between reads.
 ## Limitations
 
 A SERP varies by day, location and device, so one read is a snapshot, not a stable value. The threshold is a convention that I use, not a rule from Google. Overlap says nothing about whether a page should exist, only about what Google serves today.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [O que é SERP?](https://lucasferrazseo.com/glossario/serp/) (glossary entry, Lucas Ferraz SEO): the elements of the Google results page and what changed with AI Overviews and AI Mode.
+- [O que é intenção de busca?](https://lucasferrazseo.com/glossario/intencao-de-busca/) (glossary entry, Lucas Ferraz SEO): the five types of search intent and which page answers each search.
+- [O que é topic cluster?](https://lucasferrazseo.com/glossario/topic-cluster/) (glossary entry, Lucas Ferraz SEO): how a group of pages linked around one subject is organized, with a real example.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [serp-dominant-type](https://github.com/LucasFerrazSEO/serp-dominant-type): CLI that proposes the dominant page type in the top 10 of a search.
+- [gsc-cannibalization-finder](https://github.com/LucasFerrazSEO/gsc-cannibalization-finder): Finds Google Search Console queries split across two or more URLs of a site.
+- [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report): CLI for keyword density and top n-grams, tuned for Brazilian Portuguese.
+- [internal-link-audit](https://github.com/LucasFerrazSEO/internal-link-audit): Polite internal link crawler: orphans, depth, generic anchors, nofollow and redirects.
 
 ## Contributing
 

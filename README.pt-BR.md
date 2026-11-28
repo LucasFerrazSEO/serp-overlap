@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # serp-overlap
 
@@ -14,6 +14,8 @@
 - [Uso](#uso)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -65,6 +67,23 @@ Sim, a ferramenta é MIT. A API do Serper tem termos e preços próprios, pagos 
 ## Limitações
 
 A SERP varia por dia, local e dispositivo, então uma leitura é um retrato, não um valor estável. O limiar é uma convenção que eu uso, não regra do Google. A sobreposição não diz se uma página deve existir, só o que o Google serve hoje.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é SERP?](https://lucasferrazseo.com/glossario/serp/) (verbete do glossário da Lucas Ferraz SEO): os elementos da página de resultados do Google e o que mudou com AI Overviews e AI Mode.
+- [O que é intenção de busca?](https://lucasferrazseo.com/glossario/intencao-de-busca/) (verbete do glossário da Lucas Ferraz SEO): os 5 tipos de intenção de busca e qual página responde cada pesquisa.
+- [O que é topic cluster?](https://lucasferrazseo.com/glossario/topic-cluster/) (verbete do glossário da Lucas Ferraz SEO): como se organiza o grupo de páginas ligadas em torno de um assunto, com um exemplo real.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [serp-dominant-type](https://github.com/LucasFerrazSEO/serp-dominant-type): CLI que propõe o tipo de página dominante no top 10 de uma busca.
+- [gsc-cannibalization-finder](https://github.com/LucasFerrazSEO/gsc-cannibalization-finder): Encontra consultas do Google Search Console divididas entre duas ou mais URLs do site.
+- [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report): CLI de densidade de palavra-chave e n-gramas mais frequentes, ajustada para o português do Brasil.
+- [internal-link-audit](https://github.com/LucasFerrazSEO/internal-link-audit): Crawler educado de links internos: páginas órfãs, profundidade, âncoras genéricas, nofollow e redirecionamentos.
 
 ## Como contribuir
 
