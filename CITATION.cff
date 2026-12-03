@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "serp-overlap"
+abstract: "SERP overlap keyword clustering: compares the organic top 10 URLs of two or more searches to tell whether one page can serve both. Python CLI, MIT, by Lucas Ferraz."
+version: 1.0.0
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/serp-overlap"
+url: "https://lucasferrazseo.com/glossario/serp/"
+keywords:
+  - cli
+  - keyword-clustering
+  - keyword-grouping
+  - keyword-research
+  - open-source
+  - python
+  - search-intent
+  - seo
+  - serp

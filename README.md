@@ -6,6 +6,8 @@
 
 `serp-overlap` is a free, open source command-line tool that compares the organic top 10 URLs of two or more searches and tells you how many pages Google serves for both. Two keywords that share many URLs are usually answered by the same kind of page, so they can go to one page. It reads local JSON files and prints the report in Brazilian Portuguese.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [What it checks](#what-it-checks)
