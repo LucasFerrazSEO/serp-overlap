@@ -8,8 +8,29 @@
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line SERP overlap tool that compares the organic top 10 of two or more searches |
+| Who it is for | SEO professionals deciding whether two keywords go to one page or to separate pages |
+| Problem it solves | Knowing whether keywords that share URLs in the top 10 can be served by the same page |
+| What it checks | URLs in common for every pair of searches, URL normalization, group threshold (adjustable with `--minimo`) |
+| Input | Local JSON files (list of URLs or Serper format), or searches with `--fetch` |
+| Output | Terminal report per pair of searches, exit code 2 on a read or fetch error |
+| Requirements | Python 3.9+, standard library only (Serper API key only for `--fetch`) |
+| Runs on | Locally over JSON files, with a request to the Serper API only when `--fetch` is used with your own key |
+| Report language | Brazilian Portuguese |
+| Related surfaces | Google organic results |
+| Limitations | A SERP varies by day, location and device, so one read is a snapshot, not a stable value |
+| License | MIT |
+| Version | v1.0.0 |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [What it checks](#what-it-checks)
 - [Requirements](#requirements)
 - [Installation](#installation)

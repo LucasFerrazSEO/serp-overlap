@@ -8,8 +8,29 @@
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Ferramenta de linha de comando de sobreposição de SERP que compara o top 10 orgânico de duas ou mais buscas |
+| Para quem é | Profissionais de SEO que decidem se duas palavras-chave vão para uma página só ou para páginas separadas |
+| Problema que resolve | Saber se palavras-chave que dividem URLs no top 10 podem ser atendidas pela mesma página |
+| O que verifica | URLs em comum em cada par de buscas, normalização das URLs, limiar de grupo (ajustável com `--minimo`) |
+| Entrada | Arquivos JSON locais (lista de URLs ou formato do Serper), ou buscas com `--fetch` |
+| Saída | Relatório no terminal por par de buscas, código de saída 2 em erro de leitura ou de busca |
+| Requisitos | Python 3.9+, só biblioteca padrão (chave da API do Serper só para `--fetch`) |
+| Onde roda | Localmente sobre arquivos JSON, com requisição à API do Serper só quando `--fetch` é usado com a sua chave |
+| Idioma do relatório | Português do Brasil |
+| Superfícies relacionadas | Resultados orgânicos do Google |
+| Limitações | A SERP varia por dia, local e dispositivo, então uma leitura é um retrato, não um valor estável |
+| Licença | MIT |
+| Versão | v1.0.0 |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [O que a ferramenta verifica](#o-que-a-ferramenta-verifica)
 - [Requisitos](#requisitos)
 - [Instalação](#instalação)

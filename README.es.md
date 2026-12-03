@@ -8,8 +8,29 @@
 
 Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Herramienta de línea de comandos de solapamiento de SERP que compara el top 10 orgánico de dos o más búsquedas |
+| Para quién es | Profesionales de SEO que deciden si dos palabras clave van a una sola página o a páginas separadas |
+| Problema que resuelve | Saber si palabras clave que comparten URL en el top 10 pueden atenderse con la misma página |
+| Qué verifica | URL en común en cada par de búsquedas, normalización de las URL, umbral de grupo (ajustable con `--minimo`) |
+| Entrada | Archivos JSON locales (lista de URL o formato de Serper), o búsquedas con `--fetch` |
+| Salida | Informe en la terminal por par de búsquedas, código de salida 2 ante un error de lectura o de descarga |
+| Requisitos | Python 3.9+, solo biblioteca estándar (clave de la API de Serper solo para `--fetch`) |
+| Dónde se ejecuta | Localmente sobre archivos JSON, con solicitud a la API de Serper solo cuando se usa `--fetch` con una clave propia |
+| Idioma del informe | Portugués de Brasil |
+| Superficies relacionadas | Resultados orgánicos de Google |
+| Limitaciones | Una SERP varía según el día, la ubicación y el dispositivo, así que una lectura es una instantánea, no un valor estable |
+| Licencia | MIT |
+| Versión | v1.0.0 |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Qué verifica](#qué-verifica)
 - [Requisitos](#requisitos)
 - [Instalación](#instalación)
