@@ -25,7 +25,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Limitaciones | Una SERP varía según el día, la ubicación y el dispositivo, así que una lectura es una instantánea, no un valor estable |
 | Licencia | MIT |
 | Versión | v1.0.0 |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido
